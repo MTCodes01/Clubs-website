@@ -1,6 +1,7 @@
 {
-  "name": "CEAL Clubs",
-  "short_name": "Clubs",
+  "name": "CEAL Clubs - College of Engineering Attingal Student Organizations",
+  "short_name": "CEAL Clubs",
+  "description": "Official portal for student clubs at College of Engineering Attingal (CEAL), IHRD Kerala.",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",
@@ -15,7 +16,13 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#ffffff",
-  "background_color": "#ffffff",
-  "display": "standalone"
+  "start_url": "/",
+  "scope": "/",
+  "theme_color": "#0d1117",
+  "background_color": "#0d1117",
+  "display": "standalone",
+  "lang": "en-IN",
+  "categories": ["education"],
+  "related_applications": [],
+  "prefer_related_applications": false
 }
