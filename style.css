@@ -43,6 +43,86 @@ body {
   padding: 40px 20px;
 }
 
+/* Announcement Bar */
+.announcement-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--card-border);
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  font-weight: 400;
+  z-index: 50;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 12px 0;
+  text-decoration: none;
+  display: block;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.announcement-bar:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 60s linear infinite;
+}
+
+.marquee:hover {
+  animation-play-state: paused;
+}
+
+.marquee-content {
+  display: flex;
+}
+
+.marquee-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-right: 8px;
+}
+
+.separator {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  opacity: 0.6;
+  margin-left: 8px;
+}
+
+.marquee-item i {
+  font-size: 1.2rem;
+  color: var(--ieee-text);
+}
+
+.marquee-item .visit-link {
+  color: var(--ieee-text);
+  font-weight: 600;
+  text-decoration: underline;
+  transition: all 0.2s ease;
+}
+
+.announcement-bar:hover .visit-link {
+  text-shadow: 0 0 12px rgba(0, 198, 255, 0.6);
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
 /* Background Animated Orbs */
 .bg-shape {
   position: fixed;
