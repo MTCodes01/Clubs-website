@@ -402,6 +402,115 @@ body {
   color: var(--text-primary);
 }
 
+/* Featured College Fest Card (Stitch-refined) */
+.card-fest {
+  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid rgba(96, 165, 250, 0.32);
+  box-shadow:
+    0 8px 24px -8px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.card-fest:hover {
+  background: rgba(255, 255, 255, 0.085);
+  border-color: rgba(96, 165, 250, 0.62);
+  box-shadow:
+    0 12px 28px -8px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.card:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+.fest-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16px;
+  flex-shrink: 0;
+  background: rgba(12, 17, 28, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #93c5fd;
+  font-size: 20px;
+  transition:
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.card-fest:hover .fest-icon {
+  color: #bfdbfe;
+  border-color: rgba(96, 165, 250, 0.4);
+}
+
+.card-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.card-fest .card-title {
+  margin-bottom: 0;
+  color: var(--text-primary);
+}
+
+.card-fest:hover .card-title {
+  color: #93c5fd;
+}
+
+.fest-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #93c5fd;
+  background: rgba(59, 130, 246, 0.14);
+  border: 1px solid rgba(96, 165, 250, 0.28);
+}
+
+.fest-domain {
+  color: #cbd5e1;
+  font-size: 12px;
+}
+
+.card-fest:hover .card-arrow {
+  color: #93c5fd;
+}
+
+.section-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 2px 0;
+}
+
+.section-divider span {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  opacity: 0.75;
+  white-space: nowrap;
+}
+
+.section-divider::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: var(--card-border);
+}
+
 /* Footer & Socials */
 .social-footer {
   display: flex;
