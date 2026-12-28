@@ -24,7 +24,7 @@
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="512" />
   <meta property="og:image:height" content="512" />
-  <meta property="og:image:alt" content="ISTE CEAL - College of Engineering Attingal student community emblem" />
+  <meta property="og:image:alt" content="ISTE CEAL official logo" />
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary" />
@@ -33,7 +33,7 @@
   <meta name="twitter:description"
     content="ISTE CEAL is the Indian Society for Technical Education student chapter at College of Engineering Attingal, promoting technical education, workshops, hackathons, and industry readiness." />
   <meta name="twitter:image" content="https://www.ceal.in/web-app-manifest-512x512.png" />
-  <meta name="twitter:image:alt" content="ISTE CEAL - College of Engineering Attingal student community emblem" />
+  <meta name="twitter:image:alt" content="ISTE CEAL official logo" />
 
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
@@ -51,6 +51,7 @@
           "@id": "https://www.ceal.in/clubs/iste/#organization",
           "name": "ISTE CEAL",
           "url": "https://iste.ceal.in/",
+          "logo": "https://www.ceal.in/assets/logos/iste-light.png",
           "mainEntityOfPage": "https://www.ceal.in/clubs/iste/",
           "description": "The Indian Society for Technical Education student chapter at College of Engineering Attingal, bridging academic learning and industry practice through technical workshops and student development.",
           "parentOrganization": {
@@ -107,7 +108,7 @@
   <div class="bg-shape bg-teal" aria-hidden="true"></div>
   <div class="bg-shape bg-purple" aria-hidden="true"></div>
 
-  <main id="main-content" class="glass-container">
+  <main id="main-content" class="glass-container overview-container">
     <nav class="overview-nav" aria-label="Breadcrumb">
       <a href="/" class="back-link">
         <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false">
@@ -116,39 +117,41 @@
         </svg>
         Back to CEAL Clubs
       </a>
+      <span class="overview-badge">ISTE Student Chapter &middot; CEAL</span>
     </nav>
 
     <header class="overview-header">
-      <div class="overview-brand">
-        <img src="/web-app-manifest-512x512.png" alt="College of Engineering Attingal emblem for ISTE CEAL" width="56"
-          height="56" class="overview-logo iste-border" />
-        <div>
-          <p class="overview-kicker">Indian Society for Technical Education &middot; CEAL</p>
-          <h1 class="overview-title">ISTE CEAL</h1>
-        </div>
+      <div class="overview-logo-banner iste-border">
+        <img src="/assets/logos/iste-light.png" alt="ISTE CEAL official logo" width="120" height="40" />
       </div>
+      <h1 class="overview-title">ISTE CEAL</h1>
       <p class="overview-intro">
-        The ISTE Student Chapter at College of Engineering Attingal promotes technical education excellence by
-        connecting classroom engineering foundations with practical industry skills and leadership.
+        The Indian Society for Technical Education (ISTE) Student Chapter at College of Engineering Attingal promotes
+        technical education excellence by connecting classroom engineering foundations with practical industry skills
+        and leadership.
       </p>
     </header>
 
     <section class="overview-section" aria-labelledby="iste-focus">
-      <h2 id="iste-focus" class="overview-heading">Main Activities &amp; Focus Areas</h2>
+      <h2 id="iste-focus" class="overview-heading">Focus Areas &amp; Initiatives</h2>
       <ul class="overview-list">
-        <li>Advancing technical education quality and practical engineering skills</li>
-        <li>Student development, leadership, and professional growth</li>
-        <li>Technical workshops, hackathons, and skill-building programs</li>
-        <li>Bridging academic concepts with real-world industry exposure</li>
+        <li>
+          <div><strong>Technical Workshops &amp; Labs</strong> - Hands-on sessions covering emerging technologies,
+            design tools, and programming.</div>
+        </li>
+        <li>
+          <div><strong>Hackathons &amp; Coding Challenges</strong> - Campus-wide and open technical competitions that
+            build problem-solving skills.</div>
+        </li>
+        <li>
+          <div><strong>Orientation &amp; Team Building</strong> - Welcoming new student cohorts and fostering
+            collaborative engineering leadership.</div>
+        </li>
+        <li>
+          <div><strong>Industry Readiness</strong> - Bridging academic theory with practical engineering standards.
+          </div>
+        </li>
       </ul>
-    </section>
-
-    <section class="overview-section" aria-labelledby="iste-community">
-      <h2 id="iste-community" class="overview-heading">Community &amp; Initiatives</h2>
-      <p class="overview-intro">
-        As part of the Indian Society for Technical Education network, ISTE CEAL organizes campus programs,
-        competitions, and collaborative sessions that prepare students for engineering careers.
-      </p>
     </section>
 
     <div class="overview-actions">
@@ -162,7 +165,7 @@
       <a href="/" class="btn-secondary">All CEAL Clubs</a>
     </div>
 
-    <footer class="site-footer">
+    <footer class="site-footer overview-footer">
       <p>powered by <a href="https://foss.ceal.in/chamber/303/train.html" target="_blank" rel="noopener noreferrer"
           class="train-link">train303</a> and <a href="https://foss.ceal.in/chamber/505/deploy.html" target="_blank"
           rel="noopener noreferrer" class="deploy-link">deploy505</a></p>
